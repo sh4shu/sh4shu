@@ -1,0 +1,1 @@
+Upload README.md, assets/ and scripts/ to the repository root. Add .github/workflows/telemetry.yml manually using Add file > Create new file if browser upload skips it. Open Actions > Update race telemetry > Run workflow. Check logs if it fails. The Monaco graphic is schematic and simulated. SVG animation support varies by viewer.
